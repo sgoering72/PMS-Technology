@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Middle School Technology — Course Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <div class="brand">Middle School Technology</div>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="networks.html">Computer Networks</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <h1>Course Hub</h1>
+    <p>Welcome! Use this page to access lessons, slides, worksheets, and quick links.</p>
+
+    <section>
+      <h2>Units</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Computer Networks</h3>
+          <p>Learn what networks are, PAN/LAN/WAN, and common topologies.</p>
+          <p>
+            <a href="networks.html">Open the lesson page →</a>
+          </p>
+          <p>
+            Resources:
+            <a href="slides/computer-networks.pptx">Slides (PPTX)</a> ·
+            <a href="worksheets/computer-networks-worksheet.docx">Worksheet (DOCX)</a>
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Typing & Accuracy</h3>
+          <p>Practice sessions, speed tracking, and tips for accuracy.</p>
+          <p><em>Coming soon</em></p>
+        </article>
+
+        <article class="card">
+          <h3>Digital Citizenship</h3>
+          <p>Online safety, privacy, and responsible sharing.</p>
+          <p><em>Coming soon</em></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      © <span id="year"></span> Middle School Technology · Teacher: Mr. Goering
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
